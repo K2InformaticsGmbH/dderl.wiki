@@ -7,7 +7,7 @@
 1. `npm` : Verify (`npm --version`) and update ` npm install --global npm@latest` (optionally if required)
 1. Install git : (Windows) https://desktop.github.com/ and https://git-for-windows.github.io/
 1. [Windows] Install C++ build tools (for erlscrypt and erloci) : http://landinghub.visualstudio.com/visual-cpp-build-tools
-1. [Windows] Add and 
+1. [Windows] add `cl.exe` and `msbuild.exe` to `PATH` : verify from cmd
 1. Setup a development path. Referred to as `$ROOT` in rest of this document
 1. Download and install `rebar`
     1. `cd $ROOT`
@@ -25,6 +25,7 @@
 
 # Build MSI
 1. Install and add to `PATH` wix tools : http://wixtoolset.org/releases/
+1. Verify `candle.exe` and `light.exe` are accessible in cmd/bash
 1. 
 
 # Contribute
