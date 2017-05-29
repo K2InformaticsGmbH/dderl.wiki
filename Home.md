@@ -5,18 +5,27 @@
 1. Install `node.js` (https://nodejs.org/en/download/)
 1. Verify that Node.js is added to path : `node --version`
 1. `npm` : Verify (`npm --version`) and update ` npm install --global npm@latest` (optionally if required)
-1. Install git : 
+1. Install git : (Windows) https://desktop.github.com/ and https://git-for-windows.github.io/
+1. [Windows] Install C++ build tools (for erlscrypt and erloci) : http://landinghub.visualstudio.com/visual-cpp-build-tools
+1. [Windows] Add and 
 1. Setup a development path. Referred to as `$ROOT` in rest of this document
 1. Download and install `rebar`
     1. `cd $ROOT`
-    1. `git clone https://github.com/K2InformaticsGmbH/rebar`
+    1. `git clone https://github.com/rebar/rebar`
     1. `cd $ROOT\rebar`
     1. `./bootstrap` (`./bootstrap.bat` for windows)
     1. Add `$ROOT\rebar` to your system `PATH`
 
 # Build DDErl
 1. `git clone https://github.com/K2InformaticsGmbH/dderl` in `$ROOT`
-1. cd ``
-1. cd 
-https://github.com/K2InformaticsGmbH/erloci
+1. cd `$ROOT\dderl`
+1. `rebar get-deps`
+1. `rebar compile`
+1. [Deps:erloci compile] follow development Environment setup instruction at https://github.com/K2InformaticsGmbH/erloci
+
 # Build MSI
+1. Install and add to `PATH` wix tools : http://wixtoolset.org/releases/
+1. 
+
+# Contribute
+Use your git credentials to login to github and push or pull request. If you are missing permissions please contact the original author of the Project.
