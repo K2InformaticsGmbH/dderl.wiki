@@ -26,7 +26,9 @@
 # Build MSI
 1. Install and add to `PATH` wix tools : http://wixtoolset.org/releases/
 1. Verify `candle.exe` and `light.exe` are accessible in cmd/bash
-1. 
+1. In `$ROOT\dderl`
+1. `git checkout release`
+1. `.\deps\erlpkg\windows\build_msi.escript -v`
 
 # Contribute
 Use your git credentials to login to github and push or pull request. If you are missing permissions please contact the original author of the Project.
