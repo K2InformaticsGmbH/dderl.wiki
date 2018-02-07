@@ -1,0 +1,2 @@
+### Q. rebar3 Compilation fails at erlscrypt (on windows)
+**A.** Execute the command enabling debug using `DEBUG=1`. If the error is not able to link, then check where link.exe is using `which link`. If this is pointing to the Git folder then either remove the Git link.exe or rename to say link_.exe. Now try compiling again
