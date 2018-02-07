@@ -5,23 +5,22 @@
 1. Install `node.js` (https://nodejs.org/en/download/)
 1. Verify that Node.js is added to path : `node --version`
 1. `npm` : Verify (`npm --version`) and update ` npm install --global npm@latest` (optionally if required)
-1. Install git : (Windows) https://desktop.github.com/ and https://git-for-windows.github.io/
-1. [Windows] Install C++ build tools (for erlscrypt and erloci) : http://landinghub.visualstudio.com/visual-cpp-build-tools
-1. [Windows] add `cl.exe` and `msbuild.exe` to `PATH` : verify from cmd
+1. Install git : (Windows) https://git-scm.com/downloads
+1. Follow setup instructions at https://github.com/k2informaticsgmbh/erlscrypt to set up environment for erlscrypt.
 1. Setup a development path. Referred to as `$ROOT` in rest of this document
-1. Download and install `rebar`
+1. Download and set up 
     1. `cd $ROOT`
-    1. `git clone https://github.com/rebar/rebar`
-    1. `cd $ROOT\rebar`
-    1. `./bootstrap` (`./bootstrap.bat` for windows)
+    1. `mkdir rebar3`
+    1. `cd rebar3`
+    1. Download rebar3 from https://s3.amazonaws.com/rebar3/rebar3
     1. Add `$ROOT\rebar` to your system `PATH`
 
 # Build DDErl
 1. `git clone https://github.com/K2InformaticsGmbH/dderl` in `$ROOT`
 1. cd `$ROOT\dderl`
-1. `rebar get-deps`
-1. `rebar compile`
-1. [Deps:erloci compile] follow development Environment setup instruction at https://github.com/K2InformaticsGmbH/erloci
+1. `NO_OCI=true rebar get-deps`
+1. `NO_OCI=true rebar compile`
+1. To compile with erloci follow setup instruction at https://github.com/K2InformaticsGmbH/erloci and execute the above two commands without `NO_OCI=true`
 
 # Build MSI
 1. Install and add to `PATH` wix tools : http://wixtoolset.org/releases/
