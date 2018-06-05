@@ -13,13 +13,13 @@
     1. `mkdir rebar3`
     1. `cd rebar3`
     1. Download rebar3 from https://s3.amazonaws.com/rebar3/rebar3
-    1. Add `$ROOT\rebar` to your system `PATH`
+    1. Add `$ROOT\rebar3` to your system `PATH`
 
 # Build DDErl
 1. `git clone https://github.com/K2InformaticsGmbH/dderl` in `$ROOT`
 1. cd `$ROOT\dderl`
-1. `NO_OCI=true rebar get-deps`
-1. `NO_OCI=true rebar compile`
+1. `NO_OCI=true rebar3 get-deps`
+1. `NO_OCI=true rebar3 compile`
 1. To compile with erloci follow setup instruction at https://github.com/K2InformaticsGmbH/erloci and execute the above two commands without `NO_OCI=true`
 
 # Build MSI
