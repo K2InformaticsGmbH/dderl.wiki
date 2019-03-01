@@ -1,3 +1,10 @@
+![Travis (.org)](https://img.shields.io/travis/K2InformaticsGmbH/dderl.svg)
+![Coveralls github](https://img.shields.io/coveralls/github/K2InformaticsGmbH/dderl.svg)
+![GitHub](https://img.shields.io/github/license/K2InformaticsGmbH/dderl.svg)
+![GitHub release](https://img.shields.io/github/release/K2InformaticsGmbH/dderl.svg)
+![GitHub Release Date](https://img.shields.io/github/release-date/K2InformaticsGmbH/dderl.svg)
+![GitHub commits since latest release](https://img.shields.io/github/commits-since/K2InformaticsGmbH/dderl/3.2.0.svg)
+
 # Erlang Development setup
 1. Install Erlang (http://www.erlang.org/downloads) - download and install right build matching target OS and architecture
 1. Add `erlang\erlX.Y\bin` to your system `PATH`
